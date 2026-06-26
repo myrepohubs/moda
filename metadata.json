@@ -1,0 +1,6 @@
+{
+  "name": "Formal Wear POS & Return Manager",
+  "description": "An interactive management console and POS system for luxury rental and return status tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
